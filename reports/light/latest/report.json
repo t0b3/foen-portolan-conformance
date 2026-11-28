@@ -1,12 +1,12 @@
 {
   "schema": "foen-portolan-conformance/report@1",
   "run": {
-    "started": "2026-11-27T13:09:55Z",
-    "finished": "2026-11-27T13:10:06Z",
+    "started": "2026-11-28T12:26:18Z",
+    "finished": "2026-11-28T12:26:28Z",
     "mode": "light",
     "infra_errors": [],
-    "previous_run": "2026-11-26T13:13:33Z",
-    "reproduce": "# Validators at the versions used in this run:\nuv tool install --force rashid==0.5.1\nuv tool install --force portolan-cli==0.9.0\nuv tool install --force stac-valid==4.7.0\nuv tool install --force stac-check==2.0.0\nuv tool install --force geoparquet-io==1.8.0\nuv tool install --force rasterio --with rio-cogeo==7.0.4\n# pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2\n# This repository at the same commit, then:\nconformance run --config config.yaml --out reports/ --mode light --catalog bafu-portolan --max-asset-size-gb 2\n# Spec: portolan-sdi/portolan-spec@v0.3.0 (f758c6e5ec05e411a19a276251bbbe3b8ba53916)",
+    "previous_run": "2026-11-27T13:09:55Z",
+    "reproduce": "# Validators at the versions used in this run:\nuv tool install --force rashid==0.5.1\nuv tool install --force portolan-cli==0.9.0\nuv tool install --force stac-valid==4.7.1\nuv tool install --force stac-check==2.0.0\nuv tool install --force geoparquet-io==1.8.0\nuv tool install --force rasterio --with rio-cogeo==7.0.4\n# pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2\n# This repository at the same commit, then:\nconformance run --config config.yaml --out reports/ --mode light --catalog bafu-portolan --max-asset-size-gb 2\n# Spec: portolan-sdi/portolan-spec@v0.3.0 (f758c6e5ec05e411a19a276251bbbe3b8ba53916)",
     "findings_parquet": true,
     "parquet": {
       "format_version": "2.6",
@@ -55,7 +55,7 @@
     "rashid": "0.5.1",
     "rio-cogeo": "7.0.4",
     "stac-check": "2.0.0",
-    "stac-validator": "4.7.0",
+    "stac-validator": "4.7.1",
     "uv": "0.13.10",
     "zarr-probe": "native-0.1.0"
   },
@@ -3994,17 +3994,7 @@
       },
       "changes.resolved": {
         "kind": "findings",
-        "ids": [
-          "ffed6fb2631aac7e",
-          "e0425179e8f0128a",
-          "0c09de33bc44bc52",
-          "c4b4f76427556e8a",
-          "e3eb76e485b2d637",
-          "51e66d1162d84ea0",
-          "f4243e4545b34310",
-          "bd851ad393f82558",
-          "7bc669229b3141ba"
-        ],
+        "ids": [],
         "label": "Resolved since the last run"
       }
     }
@@ -4012,179 +4002,7 @@
   "changes": {
     "baseline": false,
     "new": [],
-    "resolved": [
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "ba",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
-        "check_id": "c967f5999c907",
-        "fingerprint": "ffed6fb2631aac7e"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "ei",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
-        "check_id": "c68431c690361",
-        "fingerprint": "e0425179e8f0128a"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "hydro_stations",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
-        "check_id": "c3c05a1f03ab3",
-        "fingerprint": "0c09de33bc44bc52"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "ip",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
-        "check_id": "cb6606375dd4e",
-        "fingerprint": "c4b4f76427556e8a"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "mfm-u_stations",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
-        "check_id": "cf153c79fb9ad",
-        "fingerprint": "e3eb76e485b2d637"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "naqua_regions",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
-        "check_id": "c134cc2bfa878",
-        "fingerprint": "51e66d1162d84ea0"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "nawa_trend_stations",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
-        "check_id": "c51d5d29d54cd",
-        "fingerprint": "f4243e4545b34310"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "nk",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
-        "check_id": "c8fe3e5bddbe8",
-        "fingerprint": "bd851ad393f82558"
-      },
-      {
-        "catalog_id": "bafu-portolan",
-        "tool": "stac-check",
-        "rule_id": "stac-check:invalid",
-        "severity": "error",
-        "message": "",
-        "collection": "ub",
-        "item": null,
-        "asset_href": null,
-        "format": null,
-        "tool_version": "1.15.1",
-        "spec_requirement_id": null,
-        "details": {
-          "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json"
-        },
-        "reproduce": "uvx --from stac-check==1.15.1 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
-        "check_id": "cf169aa6a4392",
-        "fingerprint": "7bc669229b3141ba"
-      }
-    ]
+    "resolved": []
   },
   "coverage": [
     {
@@ -7424,13 +7242,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
       "check_id": "cf7ca7b158ec7",
       "fingerprint": "e947a46019cf09c0"
     },
@@ -7783,13 +7601,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
       "check_id": "c546a4855d4cb",
       "fingerprint": "fb5a5d35c11a9b25"
     },
@@ -8142,13 +7960,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
       "check_id": "c1766043c5b33",
       "fingerprint": "798382394602162f"
     },
@@ -8368,13 +8186,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
       "check_id": "cc736e431ad24",
       "fingerprint": "b3d1d18915745f17"
     },
@@ -8727,13 +8545,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
       "check_id": "c0e992e248895",
       "fingerprint": "4150f69fd1d5aaeb"
     },
@@ -8991,13 +8809,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
       "check_id": "c983f97e2726d",
       "fingerprint": "cabea9ef787a5b57"
     },
@@ -9369,13 +9187,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
       "check_id": "cf8bc2ac1a41b",
       "fingerprint": "08cedee97529f88d"
     },
@@ -9576,13 +9394,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
       "check_id": "cccfd7e7832e5",
       "fingerprint": "fc2f0f85c17fa7d8"
     },
@@ -9935,13 +9753,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.7.0",
+      "tool_version": "4.7.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
+      "reproduce": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
       "check_id": "c05fc269eaeba",
       "fingerprint": "1bef857f7493205c"
     },
@@ -10698,8 +10516,8 @@
       "tool": "stac-validator",
       "name": "stac-validator catalog",
       "outcome": "pass",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10836,8 +10654,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
       "collection": "ba",
       "item": null,
@@ -11167,8 +10985,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
       "collection": "ei",
       "item": null,
@@ -11498,8 +11316,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
       "collection": "hydro_stations",
       "item": null,
@@ -11759,8 +11577,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
       "collection": "ip",
       "item": null,
@@ -12090,8 +11908,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
       "collection": "mfm-u_stations",
       "item": null,
@@ -12351,8 +12169,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
       "collection": "naqua_regions",
       "item": null,
@@ -12714,8 +12532,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
       "collection": "nawa_trend_stations",
       "item": null,
@@ -12975,8 +12793,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
       "collection": "nk",
       "item": null,
@@ -13306,8 +13124,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.7.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
-      "tool_version": "4.7.0",
+      "command": "uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
+      "tool_version": "4.7.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
       "collection": "ub",
       "item": null,
@@ -13526,6 +13344,16 @@
     {
       "date": "2026-11-27",
       "started": "2026-11-27T13:09:55Z",
+      "pct_fully_conformant": 0.0,
+      "pct_must_conformant": 33.3,
+      "must_failures": 12,
+      "should_warnings": 133,
+      "scored_assets": 15,
+      "spec_version": "0.3.0"
+    },
+    {
+      "date": "2026-11-28",
+      "started": "2026-11-28T12:26:18Z",
       "pct_fully_conformant": 0.0,
       "pct_must_conformant": 33.3,
       "must_failures": 12,
