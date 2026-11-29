@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-11-28T12:26:18Z (light mode)
+Run: 2026-11-29T12:39:57Z (light mode)
 
 | | |
 |---|---|
@@ -170,10 +170,10 @@ Each entry ends with the command that reproduces it.
 
 Each entry ends with the command that reproduces it.
 
-- **(catalog)** · - · stac-check 2.0.0 `stac-check:best-practice`: Additional Information:
+- **(catalog)** · - · stac-check 2.1.0 `stac-check:best-practice`: Additional Information:
 
   ```sh
-  uvx --from stac-check==2.0.0 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json
+  uvx --from stac-check==2.1.0 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json
   ```
 
 - **(catalog)** · llms.txt · docs-check native-0.1.0 `CNC-DOC-001`: llms.txt missing beside catalog
@@ -273,10 +273,10 @@ Each entry ends with the command that reproduces it.
   uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == "PTL-FIL-005")'
   ```
 
-- **ba** · - · stac-check 2.0.0 `stac-check:best-practice`: Additional Information:
+- **ba** · - · stac-check 2.1.0 `stac-check:best-practice`: Additional Information:
 
   ```sh
-  uvx --from stac-check==2.0.0 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
+  uvx --from stac-check==2.1.0 stac-check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
   ```
 
 - **ba** · ba.gpkg · cloud-native-classifier native-0.1.0 `CNC-FMT-001`: non-cloud-native asset: GeoPackage (application/geopackage+sqlite3)
@@ -337,7 +337,7 @@ Each entry ends with the command that reproduces it.
 uv tool install --force rashid==0.5.1
 uv tool install --force portolan-cli==0.9.0
 uv tool install --force stac-valid==4.7.1
-uv tool install --force stac-check==2.0.0
+uv tool install --force stac-check==2.1.0
 uv tool install --force geoparquet-io==1.8.0
 uv tool install --force rasterio --with rio-cogeo==7.0.4
 # pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2
@@ -375,7 +375,7 @@ conformance run --config config.yaml --out reports/ --mode light --catalog bafu-
 | python | 3.14.4 |
 | rashid | 0.5.1 |
 | rio-cogeo | 7.0.4 |
-| stac-check | 2.0.0 |
+| stac-check | 2.1.0 |
 | stac-validator | 4.7.1 |
 | uv | 0.13.10 |
 | zarr-probe | native-0.1.0 |
