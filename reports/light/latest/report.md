@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-11-29T12:39:57Z (light mode)
+Run: 2026-11-30T14:31:21Z (light mode)
 
 | | |
 |---|---|
@@ -93,34 +93,34 @@ Start at A; each best practice or recommendation not met (any MUST or SHOULD fin
 
 Each entry ends with the command that reproduces it.
 
-- **ba** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ba** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
   ```
 
-- **ei** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ei** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json
   ```
 
-- **hydro_stations** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **hydro_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json
   ```
 
-- **ip** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ip** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json
   ```
 
-- **mfm-u_stations** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **mfm-u_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json
   ```
 
 - **naqua_regions** · - · rashid 0.5.1 `PTL-AST-009`: PMTiles asset 'pmtiles' has no GeoParquet reference in its collection
@@ -141,28 +141,28 @@ Each entry ends with the command that reproduces it.
   uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == "PTL-LIV-004")'
   ```
 
-- **naqua_regions** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **naqua_regions** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json
   ```
 
-- **nawa_trend_stations** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **nawa_trend_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json
   ```
 
-- **nk** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **nk** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json
   ```
 
-- **ub** · - · stac-validator 4.7.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ub** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.7.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json
+  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json
   ```
 
 
@@ -336,7 +336,7 @@ Each entry ends with the command that reproduces it.
 # Validators at the versions used in this run:
 uv tool install --force rashid==0.5.1
 uv tool install --force portolan-cli==0.9.0
-uv tool install --force stac-valid==4.7.1
+uv tool install --force stac-valid==4.9.0
 uv tool install --force stac-check==2.1.0
 uv tool install --force geoparquet-io==1.8.0
 uv tool install --force rasterio --with rio-cogeo==7.0.4
@@ -376,6 +376,6 @@ conformance run --config config.yaml --out reports/ --mode light --catalog bafu-
 | rashid | 0.5.1 |
 | rio-cogeo | 7.0.4 |
 | stac-check | 2.1.0 |
-| stac-validator | 4.7.1 |
+| stac-validator | 4.9.0 |
 | uv | 0.13.10 |
 | zarr-probe | native-0.1.0 |
