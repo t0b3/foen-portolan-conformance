@@ -1,12 +1,12 @@
 {
   "schema": "foen-portolan-conformance/report@1",
   "run": {
-    "started": "2026-12-03T03:11:33Z",
-    "finished": "2026-12-03T03:11:43Z",
+    "started": "2026-12-04T04:50:26Z",
+    "finished": "2026-12-04T04:50:36Z",
     "mode": "light",
     "infra_errors": [],
-    "previous_run": "2026-12-01T21:59:01Z",
-    "reproduce": "# Validators at the versions used in this run:\nuv tool install --force rashid==0.5.1\nuv tool install --force portolan-cli==0.9.0\nuv tool install --force stac-valid==4.9.0\nuv tool install --force stac-check==2.1.0\nuv tool install --force geoparquet-io==1.8.0\nuv tool install --force rasterio --with rio-cogeo==7.0.4\n# pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2\n# This repository at the same commit, then:\nconformance run --config config.yaml --out reports/ --mode light --catalog bafu-portolan --max-asset-size-gb 2\n# Spec: portolan-sdi/portolan-spec@v0.3.0 (f758c6e5ec05e411a19a276251bbbe3b8ba53916)",
+    "previous_run": "2026-12-03T03:11:33Z",
+    "reproduce": "# Validators at the versions used in this run:\nuv tool install --force rashid==0.5.2\nuv tool install --force portolan-cli==0.9.0\nuv tool install --force stac-valid==4.9.1\nuv tool install --force stac-check==2.1.0\nuv tool install --force geoparquet-io==1.8.0\nuv tool install --force rasterio --with rio-cogeo==7.0.4\n# pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2\n# This repository at the same commit, then:\nconformance run --config config.yaml --out reports/ --mode light --catalog bafu-portolan --max-asset-size-gb 2\n# Spec: portolan-sdi/portolan-spec@v0.3.0 (f758c6e5ec05e411a19a276251bbbe3b8ba53916)",
     "findings_parquet": true,
     "parquet": {
       "format_version": "2.6",
@@ -52,10 +52,10 @@
     "pmtiles": "1.31.2",
     "portolan-cli": "0.9.0",
     "python": "3.14.4",
-    "rashid": "0.5.1",
+    "rashid": "0.5.2",
     "rio-cogeo": "7.0.4",
     "stac-check": "2.1.0",
-    "stac-validator": "4.9.0",
+    "stac-validator": "4.9.1",
     "uv": "0.13.12",
     "zarr-probe": "native-0.1.0"
   },
@@ -7188,12 +7188,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "catalog.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-CNF-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-CNF-005\")'",
       "check_id": "c4f78b3235997",
       "fingerprint": "cb5e2b401d79e6b5"
     },
@@ -7207,12 +7207,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "upstream_rule": "PTL-GEN-002"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-GEN-002\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-GEN-002\")'",
       "check_id": "ce8c4dcd59955",
       "fingerprint": "1398c5cd3fd4da5d"
     },
@@ -7242,13 +7242,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
       "check_id": "cf7ca7b158ec7",
       "fingerprint": "e947a46019cf09c0"
     },
@@ -7262,12 +7262,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "78c2090e38db09b5"
     },
@@ -7281,12 +7281,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "2054a660ecb36068"
     },
@@ -7300,12 +7300,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "5f46c90e5844fbb5"
     },
@@ -7319,12 +7319,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "c40113eca255e419"
     },
@@ -7338,12 +7338,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "5a81bbc344fbbaca"
     },
@@ -7357,12 +7357,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "7d3bec3016f782ce"
     },
@@ -7376,12 +7376,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "4347a07a5c746704"
     },
@@ -7395,12 +7395,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "e7726398b37fc3f1"
     },
@@ -7414,12 +7414,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "457a929bdedb5255"
     },
@@ -7433,12 +7433,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "e48c205ea0a4df1b"
     },
@@ -7452,12 +7452,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "6316beac48ecac5c"
     },
@@ -7471,12 +7471,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "64f3604c2392ddf9"
     },
@@ -7490,12 +7490,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "5b891ef46d6da86d"
     },
@@ -7509,12 +7509,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "959f2d293ec3d2eb"
     },
@@ -7528,12 +7528,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ba/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "d38306261c23293d"
     },
@@ -7601,13 +7601,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
       "check_id": "c546a4855d4cb",
       "fingerprint": "fb5a5d35c11a9b25"
     },
@@ -7621,12 +7621,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "806fb064c8140024"
     },
@@ -7640,12 +7640,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "b6b94d954e310aa5"
     },
@@ -7659,12 +7659,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "1ab05f132731f8a2"
     },
@@ -7678,12 +7678,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "fc0f5fcf84f9c192"
     },
@@ -7697,12 +7697,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "5d54681a9aaa8377"
     },
@@ -7716,12 +7716,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "0bb300521952dbc0"
     },
@@ -7735,12 +7735,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "93373da23de73427"
     },
@@ -7754,12 +7754,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "a962f1b4caee3358"
     },
@@ -7773,12 +7773,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "d4c520c14401884f"
     },
@@ -7792,12 +7792,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "954c0222063c29f3"
     },
@@ -7811,12 +7811,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "4ac830a2526be238"
     },
@@ -7830,12 +7830,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "c1b60e1f05f59da9"
     },
@@ -7849,12 +7849,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "c3bfd75590bdeb00"
     },
@@ -7868,12 +7868,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "5df91337268ce971"
     },
@@ -7887,12 +7887,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ei/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "4b9d8f48051f87b7"
     },
@@ -7960,13 +7960,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
       "check_id": "c1766043c5b33",
       "fingerprint": "798382394602162f"
     },
@@ -7980,12 +7980,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "5ce2b6a7f20e62a2"
     },
@@ -7999,12 +7999,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "43663a4314ff4f07"
     },
@@ -8018,12 +8018,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "e42b229b76bf1b97"
     },
@@ -8037,12 +8037,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "04c1f2df2e03adc3"
     },
@@ -8056,12 +8056,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "eb2716e47a3e7c3e"
     },
@@ -8075,12 +8075,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "38d847a48ce0e0c5"
     },
@@ -8094,12 +8094,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "f6065134ff177247"
     },
@@ -8113,12 +8113,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "f8b45a84092b6aff"
     },
@@ -8132,12 +8132,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "hydro_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "dad01ce2297f2a89"
     },
@@ -8186,13 +8186,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
       "check_id": "cc736e431ad24",
       "fingerprint": "b3d1d18915745f17"
     },
@@ -8206,12 +8206,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "18f73e85c2919d0a"
     },
@@ -8225,12 +8225,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "d76d972689958616"
     },
@@ -8244,12 +8244,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "5ca54d65ca416e8b"
     },
@@ -8263,12 +8263,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "aad7404037e2aabd"
     },
@@ -8282,12 +8282,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "9e73caede3073abb"
     },
@@ -8301,12 +8301,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "9345ddb2a2e8ecfe"
     },
@@ -8320,12 +8320,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "6b49395177b44b8f"
     },
@@ -8339,12 +8339,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "a52bba567c37fb0f"
     },
@@ -8358,12 +8358,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "3ba6dac5c35a6842"
     },
@@ -8377,12 +8377,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "f1091f3722fc3d69"
     },
@@ -8396,12 +8396,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "98eaf91809727ff7"
     },
@@ -8415,12 +8415,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "911d009b0db35765"
     },
@@ -8434,12 +8434,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "6b6901edd2cf67ca"
     },
@@ -8453,12 +8453,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "bff457c3f2c6dae6"
     },
@@ -8472,12 +8472,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ip/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "80b4d9d2a24eed64"
     },
@@ -8545,13 +8545,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
       "check_id": "c0e992e248895",
       "fingerprint": "4150f69fd1d5aaeb"
     },
@@ -8565,12 +8565,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "12878c32c8e2f9d7"
     },
@@ -8584,12 +8584,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "c4487f5cdf753805"
     },
@@ -8603,12 +8603,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "7c605961b2f07893"
     },
@@ -8622,12 +8622,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "e4e9604ca1628262"
     },
@@ -8641,12 +8641,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "35a482ea968770c8"
     },
@@ -8660,12 +8660,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "fa6970812434899f"
     },
@@ -8679,12 +8679,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "609bd04fa08e8b9a"
     },
@@ -8698,12 +8698,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "mfm-u_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "6a08da49af435f44"
     },
@@ -8752,12 +8752,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
       "check_id": "cb89173124b3a",
       "fingerprint": "14d2ad14b4a8c16c"
     },
@@ -8771,12 +8771,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
       "check_id": "cb89173124b3a",
       "fingerprint": "2c48ab2f66bc335a"
     },
@@ -8790,12 +8790,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-LIV-004\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-LIV-004\")'",
       "check_id": "c90e57da00817",
       "fingerprint": "c5e8626dd70538cb"
     },
@@ -8809,13 +8809,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
       "check_id": "c983f97e2726d",
       "fingerprint": "cabea9ef787a5b57"
     },
@@ -8829,12 +8829,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "e68e013b12333ab1"
     },
@@ -8848,12 +8848,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "8e431e2f11b8a5e6"
     },
@@ -8867,12 +8867,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "b2175e253f493d59"
     },
@@ -8886,12 +8886,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "917328d1b19673b2"
     },
@@ -8905,12 +8905,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "eff2b103832ddc03"
     },
@@ -8924,12 +8924,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "dc1ca6adb4c6d162"
     },
@@ -8943,12 +8943,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "78c44fd969be5df3"
     },
@@ -8962,12 +8962,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "b69ee041310ac23b"
     },
@@ -8981,12 +8981,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "bfe09f037aa89eed"
     },
@@ -9000,12 +9000,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "f60bd8c9382ea359"
     },
@@ -9019,12 +9019,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "28f83569a5f8262a"
     },
@@ -9038,12 +9038,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "c63cffefa6aee9d4"
     },
@@ -9057,12 +9057,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "cf4e4c746bb6753a"
     },
@@ -9076,12 +9076,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "f2b67a93b4262d87"
     },
@@ -9095,12 +9095,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "a3027e38a5befd2d"
     },
@@ -9114,12 +9114,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "76be447778dd5f1d"
     },
@@ -9133,12 +9133,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "naqua_regions/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "f789632c06e60b31"
     },
@@ -9187,13 +9187,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
       "check_id": "cf8bc2ac1a41b",
       "fingerprint": "08cedee97529f88d"
     },
@@ -9207,12 +9207,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "0270726fd76c5abb"
     },
@@ -9226,12 +9226,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "1be56ca329fffde6"
     },
@@ -9245,12 +9245,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "661227e0b615acf4"
     },
@@ -9264,12 +9264,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "a564f04ee8233a1a"
     },
@@ -9283,12 +9283,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "66d6c54cd52ba4ea"
     },
@@ -9302,12 +9302,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "0d2d8d4dfe6ad179"
     },
@@ -9321,12 +9321,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "f34709771dede4e6"
     },
@@ -9340,12 +9340,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nawa_trend_stations/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "a987abbf41710f8e"
     },
@@ -9394,13 +9394,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
       "check_id": "cccfd7e7832e5",
       "fingerprint": "fc2f0f85c17fa7d8"
     },
@@ -9414,12 +9414,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "f4c319ac7e254d74"
     },
@@ -9433,12 +9433,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "89b355d2e8965c88"
     },
@@ -9452,12 +9452,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "aac58d8a11ee75a3"
     },
@@ -9471,12 +9471,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "bc83a10cf04b2e65"
     },
@@ -9490,12 +9490,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "a9cf07b9725a52cb"
     },
@@ -9509,12 +9509,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "9eac40ac035ac0db"
     },
@@ -9528,12 +9528,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "7f0452eea09f6d76"
     },
@@ -9547,12 +9547,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "f0b9d9a9545b28cf"
     },
@@ -9566,12 +9566,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "db257fb94a713600"
     },
@@ -9585,12 +9585,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "ed0fdadbb7ab8393"
     },
@@ -9604,12 +9604,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "3eef0623bbe55614"
     },
@@ -9623,12 +9623,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "3587635c38c0fcb5"
     },
@@ -9642,12 +9642,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "996b7eed1195b818"
     },
@@ -9661,12 +9661,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "9f27a2d54ceb4f7e"
     },
@@ -9680,12 +9680,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "nk/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "235e1a5fade83f02"
     },
@@ -9753,13 +9753,13 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "4.9.0",
+      "tool_version": "4.9.1",
       "spec_requirement_id": null,
       "details": {
         "schema": "https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json, https://schemas.stacspec.org/v1.1.0/collection-spec/json-schema/collection.json",
         "object_url": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json"
       },
-      "reproduce": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
+      "reproduce": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
       "check_id": "c05fc269eaeba",
       "fingerprint": "1bef857f7493205c"
     },
@@ -9773,12 +9773,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "fffdbbabe0dba021"
     },
@@ -9792,12 +9792,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "b21ab464e12e34f3"
     },
@@ -9811,12 +9811,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "a15260b3bbe147a6"
     },
@@ -9830,12 +9830,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "eaa98e5a20bc8338"
     },
@@ -9849,12 +9849,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "d4ff5bf21a4b9a73"
     },
@@ -9868,12 +9868,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "b18eed0af7031c20"
     },
@@ -9887,12 +9887,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "352f0447ffdae9af"
     },
@@ -9906,12 +9906,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
       "check_id": "cd3f453737014",
       "fingerprint": "ce5bba5d1c10b6c8"
     },
@@ -9925,12 +9925,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "f9d6928bd69c0141"
     },
@@ -9944,12 +9944,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "5a6ea9de59763dce"
     },
@@ -9963,12 +9963,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "d4b461a81cbf9caa"
     },
@@ -9982,12 +9982,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "8952a135b8250e7d"
     },
@@ -10001,12 +10001,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
       "check_id": "c4d67d81dc6f5",
       "fingerprint": "3ca06a686317e19d"
     },
@@ -10020,12 +10020,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "81dccc9669ea6a89"
     },
@@ -10039,12 +10039,12 @@
       "item": null,
       "asset_href": null,
       "format": null,
-      "tool_version": "0.5.1",
+      "tool_version": "0.5.2",
       "spec_requirement_id": null,
       "details": {
         "location": "ub/collection.json"
       },
-      "reproduce": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "reproduce": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
       "check_id": "c3a47484300e8",
       "fingerprint": "cf9bb4027956c0a9"
     },
@@ -10232,8 +10232,8 @@
       "tool": "rashid",
       "name": "rashid check",
       "outcome": "fail",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10249,8 +10249,8 @@
       "tool": "rashid",
       "name": "PTL-AST-003",
       "outcome": "warn",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-003\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10329,8 +10329,8 @@
       "tool": "rashid",
       "name": "PTL-AST-009",
       "outcome": "fail",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-009\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10349,8 +10349,8 @@
       "tool": "rashid",
       "name": "PTL-AST-010",
       "outcome": "warn",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-AST-010\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10407,8 +10407,8 @@
       "tool": "rashid",
       "name": "PTL-CNF-005",
       "outcome": "info",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-CNF-005\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-CNF-005\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10426,8 +10426,8 @@
       "tool": "rashid",
       "name": "PTL-FIL-005",
       "outcome": "warn",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-FIL-005\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10459,8 +10459,8 @@
       "tool": "rashid",
       "name": "PTL-GEN-002",
       "outcome": "info",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-GEN-002\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-GEN-002\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10478,8 +10478,8 @@
       "tool": "rashid",
       "name": "PTL-LIV-004",
       "outcome": "fail",
-      "command": "uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-LIV-004\")'",
-      "tool_version": "0.5.1",
+      "command": "uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --no-data | jq '.findings[] | select(.rule_id == \"PTL-LIV-004\")'",
+      "tool_version": "0.5.2",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10516,8 +10516,8 @@
       "tool": "stac-validator",
       "name": "stac-validator catalog",
       "outcome": "pass",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json",
       "collection": null,
       "item": null,
@@ -10654,8 +10654,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json",
       "collection": "ba",
       "item": null,
@@ -10985,8 +10985,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json",
       "collection": "ei",
       "item": null,
@@ -11316,8 +11316,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json",
       "collection": "hydro_stations",
       "item": null,
@@ -11577,8 +11577,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json",
       "collection": "ip",
       "item": null,
@@ -11908,8 +11908,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json",
       "collection": "mfm-u_stations",
       "item": null,
@@ -12169,8 +12169,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json",
       "collection": "naqua_regions",
       "item": null,
@@ -12532,8 +12532,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json",
       "collection": "nawa_trend_stations",
       "item": null,
@@ -12793,8 +12793,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json",
       "collection": "nk",
       "item": null,
@@ -13124,8 +13124,8 @@
       "tool": "stac-validator",
       "name": "stac-validator collection",
       "outcome": "fail",
-      "command": "uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
-      "tool_version": "4.9.0",
+      "command": "uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
+      "tool_version": "4.9.1",
       "target": "https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ub/collection.json",
       "collection": "ub",
       "item": null,
@@ -13394,6 +13394,16 @@
     {
       "date": "2026-12-03",
       "started": "2026-12-03T03:11:33Z",
+      "pct_fully_conformant": 0.0,
+      "pct_must_conformant": 33.3,
+      "must_failures": 12,
+      "should_warnings": 133,
+      "scored_assets": 15,
+      "spec_version": "0.3.0"
+    },
+    {
+      "date": "2026-12-04",
+      "started": "2026-12-04T04:50:26Z",
       "pct_fully_conformant": 0.0,
       "pct_must_conformant": 33.3,
       "must_failures": 12,
