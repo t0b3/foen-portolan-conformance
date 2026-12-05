@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-11-30T16:52:33Z (full mode)
+Run: 2026-12-05T11:28:50Z (full mode)
 
 | | |
 |---|---|
@@ -111,28 +111,16 @@ Start at A; each best practice or recommendation not met (any MUST or SHOULD fin
 
 ## Changes since last run
 
-0 new, 9 resolved.
-
-**Resolved**
-
-- `error` ba · stac-check `stac-check:invalid`: 
-- `error` ei · stac-check `stac-check:invalid`: 
-- `error` hydro_stations · stac-check `stac-check:invalid`: 
-- `error` ip · stac-check `stac-check:invalid`: 
-- `error` mfm-u_stations · stac-check `stac-check:invalid`: 
-- `error` naqua_regions · stac-check `stac-check:invalid`: 
-- `error` nawa_trend_stations · stac-check `stac-check:invalid`: 
-- `error` nk · stac-check `stac-check:invalid`: 
-- `error` ub · stac-check `stac-check:invalid`: 
+0 new, 0 resolved.
 
 ## MUST failures (26)
 
 Each entry ends with the command that reproduces it.
 
-- **ba** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ba** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/collection.json
   ```
 
 - **ba** · ba.parquet · gpio 1.8.0 `gpio:all:1-failed-23-passed`: 1 failed, 23 passed
@@ -153,10 +141,10 @@ Each entry ends with the command that reproduces it.
   uvx --from geoparquet-io==1.8.0 gpio check spec https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ba/ba.parquet --json
   ```
 
-- **ei** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ei** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/collection.json
   ```
 
 - **ei** · ei.parquet · gpio 1.8.0 `gpio:all:1-failed-23-passed`: 1 failed, 23 passed
@@ -177,16 +165,16 @@ Each entry ends with the command that reproduces it.
   uvx --from geoparquet-io==1.8.0 gpio check spec https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ei/ei.parquet --json
   ```
 
-- **hydro_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **hydro_stations** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/hydro_stations/collection.json
   ```
 
-- **ip** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **ip** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/collection.json
   ```
 
 - **ip** · ip.parquet · gpio 1.8.0 `gpio:all:1-failed-23-passed`: 1 failed, 23 passed
@@ -207,40 +195,40 @@ Each entry ends with the command that reproduces it.
   uvx --from geoparquet-io==1.8.0 gpio check spec https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/ip/ip.parquet --json
   ```
 
-- **mfm-u_stations** · - · rashid 0.5.1 `PTL-DAT-007`: asset 'mfm-u_stations' provides no per-row-group spatial statistics (no bbox covering column with min/max stats, nor native GeospatialStatistics)
+- **mfm-u_stations** · - · rashid 0.5.2 `PTL-DAT-007`: asset 'mfm-u_stations' provides no per-row-group spatial statistics (no bbox covering column with min/max stats, nor native GeospatialStatistics)
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-007")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-007")'
   ```
 
-- **mfm-u_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **mfm-u_stations** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/mfm-u_stations/collection.json
   ```
 
-- **naqua_regions** · - · rashid 0.5.1 `PTL-AST-009`: PMTiles asset 'pmtiles' has no GeoParquet reference in its collection
+- **naqua_regions** · - · rashid 0.5.2 `PTL-AST-009`: PMTiles asset 'pmtiles' has no GeoParquet reference in its collection
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-009")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-009")'
   ```
 
-- **naqua_regions** · - · rashid 0.5.1 `PTL-AST-009`: PMTiles asset 'pmtiles' has no visual role
+- **naqua_regions** · - · rashid 0.5.2 `PTL-AST-009`: PMTiles asset 'pmtiles' has no visual role
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-009")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-009")'
   ```
 
-- **naqua_regions** · - · rashid 0.5.1 `PTL-LIV-004`: host 'ron-portolan.s3.eu-central-1.amazonaws.com': Access-Control-Expose-Headers omits Accept-Ranges
+- **naqua_regions** · - · rashid 0.5.2 `PTL-LIV-004`: host 'ron-portolan.s3.eu-central-1.amazonaws.com': Access-Control-Expose-Headers omits Accept-Ranges
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-LIV-004")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-LIV-004")'
   ```
 
-- **naqua_regions** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **naqua_regions** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/collection.json
   ```
 
 - **naqua_regions** · naqua_regions.pmtiles · pmtiles 1.31.2 `pmtiles:verify`: pmtiles verify failed: pmtiles: error: <input>: stat /home/runner/work/foen-portolan-conformance/foen-portolan-conformance/https:/ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/naqua_regions.pmtiles: no such file or directory
@@ -249,16 +237,16 @@ Each entry ends with the command that reproduces it.
   pmtiles verify https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/naqua_regions/naqua_regions.pmtiles   # pmtiles 1.31.2
   ```
 
-- **nawa_trend_stations** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **nawa_trend_stations** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nawa_trend_stations/collection.json
   ```
 
-- **nk** · - · stac-validator 4.9.0 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
+- **nk** · - · stac-validator 4.9.1 `stac-validator:Exception`: 'list' object has no attribute 'get' [Schema: https://schemas.portolan-sdi.org/portolan/v0.1.2/schema.json]. Error in Extensions.
 
   ```sh
-  uvx --from stac-valid==4.9.0 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json
+  uvx --from stac-valid==4.9.1 stac-validator validate https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/nk/collection.json
   ```
 
 - **nk** · nk.parquet · gpio 1.8.0 `gpio:all:1-failed-23-passed`: 1 failed, 23 passed
@@ -298,106 +286,106 @@ Each entry ends with the command that reproduces it.
   curl -sSI https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/llms.txt
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'ba' has no file:checksum
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'ba' has no file:checksum
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'ba' has no file:size
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'ba' has no file:size
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'geopackage' has no file:checksum
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'geopackage' has no file:checksum
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'geopackage' has no file:size
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'geopackage' has no file:size
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'style' has no file:checksum
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'style' has no file:checksum
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'style' has no file:size
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'style' has no file:size
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'thumbnail' has no file:checksum
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'thumbnail' has no file:checksum
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-003`: asset 'thumbnail' has no file:size
+- **ba** · - · rashid 0.5.2 `PTL-AST-003`: asset 'thumbnail' has no file:size
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-003")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-010`: asset 'ba' has no description
+- **ba** · - · rashid 0.5.2 `PTL-AST-010`: asset 'ba' has no description
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-010`: asset 'ba' has no title
+- **ba** · - · rashid 0.5.2 `PTL-AST-010`: asset 'ba' has no title
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-010`: asset 'geopackage' has no description
+- **ba** · - · rashid 0.5.2 `PTL-AST-010`: asset 'geopackage' has no description
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-010`: asset 'style' has no description
+- **ba** · - · rashid 0.5.2 `PTL-AST-010`: asset 'style' has no description
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-AST-010`: asset 'thumbnail' has no description
+- **ba** · - · rashid 0.5.2 `PTL-AST-010`: asset 'thumbnail' has no description
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-AST-010")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-DAT-007`: asset 'ba' relies on native GeospatialStatistics without a bbox covering column; a covering column remains recommended for page-level pruning
+- **ba** · - · rashid 0.5.2 `PTL-DAT-007`: asset 'ba' relies on native GeospatialStatistics without a bbox covering column; a covering column remains recommended for page-level pruning
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-007")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-007")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-DAT-020`: asset 'ba': 14 of 14 table:columns entries carry no description (BA_ID, BA_Name, BA_Alt_min, BA_Alt_moy, BA_Alt_max, and 9 more). If the dataset is a mirror and the source has no descriptions, note this in the collection README.
+- **ba** · - · rashid 0.5.2 `PTL-DAT-020`: asset 'ba': 14 of 14 table:columns entries carry no description (BA_ID, BA_Name, BA_Alt_min, BA_Alt_moy, BA_Alt_max, and 9 more). If the dataset is a mirror and the source has no descriptions, note this in the collection README.
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-020")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-DAT-020")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-FIL-005`: README.md does not appear to mention the data's provenance
+- **ba** · - · rashid 0.5.2 `PTL-FIL-005`: README.md does not appear to mention the data's provenance
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-FIL-005")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-FIL-005")'
   ```
 
-- **ba** · - · rashid 0.5.1 `PTL-FIL-005`: README.md does not appear to mention the license
+- **ba** · - · rashid 0.5.2 `PTL-FIL-005`: README.md does not appear to mention the license
 
   ```sh
-  uvx --from rashid==0.5.1 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-FIL-005")'
+  uvx --from rashid==0.5.2 rashid check https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json --json --all --schema --live | jq '.findings[] | select(.rule_id == "PTL-FIL-005")'
   ```
 
 - **ba** · - · stac-check 2.1.0 `stac-check:best-practice`: Additional Information:
@@ -452,9 +440,9 @@ Each entry ends with the command that reproduces it.
 
 ```sh
 # Validators at the versions used in this run:
-uv tool install --force rashid==0.5.1
-uv tool install --force portolan-cli==0.9.0
-uv tool install --force stac-valid==4.9.0
+uv tool install --force rashid==0.5.2
+uv tool install --force portolan-cli==0.10.0
+uv tool install --force stac-valid==4.9.1
 uv tool install --force stac-check==2.1.0
 uv tool install --force geoparquet-io==1.8.0
 uv tool install --force rasterio --with rio-cogeo==7.0.4
@@ -482,11 +470,11 @@ conformance run --config config.yaml --out reports/ --mode full --catalog bafu-p
 | hosting-probe | native-0.1.0 |
 | parquet-footer | native-0.1.0 |
 | pmtiles | 1.31.2 |
-| portolan-cli | 0.9.0 |
+| portolan-cli | 0.10.0 |
 | python | 3.14.4 |
-| rashid | 0.5.1 |
+| rashid | 0.5.2 |
 | rio-cogeo | 7.0.4 |
 | stac-check | 2.1.0 |
-| stac-validator | 4.9.0 |
-| uv | 0.13.10 |
+| stac-validator | 4.9.1 |
+| uv | 0.13.13 |
 | zarr-probe | native-0.1.0 |

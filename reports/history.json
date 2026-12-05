@@ -18,5 +18,15 @@
     "should_warnings": 189,
     "scored_assets": 15,
     "spec_version": "0.3.0"
+  },
+  {
+    "date": "2026-12-05",
+    "started": "2026-12-05T11:28:50Z",
+    "pct_fully_conformant": 0.0,
+    "pct_must_conformant": 66.7,
+    "must_failures": 26,
+    "should_warnings": 189,
+    "scored_assets": 15,
+    "spec_version": "0.3.0"
   }
 ]
