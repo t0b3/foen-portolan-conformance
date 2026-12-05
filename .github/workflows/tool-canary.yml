@@ -8,7 +8,7 @@ on:
     - cron: "37 4 * * 0"   # weekly, Sunday 04:37 UTC (the day before the full FOEN run)
   workflow_dispatch:
   pull_request:
-    paths: ["src/conformance/adapters/**", "scripts/install-tools.sh", "constraints.txt"]
+    paths: [".github/workflows/tool-canary.yml", "src/conformance/adapters/**", "scripts/install-tools.sh", "constraints.txt"]
 
 permissions:
   contents: read
@@ -49,7 +49,9 @@ jobs:
           {
             echo "catalogs:"
             find /tmp/spec/examples -name catalog.json | sort | while read -r c; do
-              id=$(basename "$(dirname "$c")")
+              rel_dir=${c#/tmp/spec/examples/}
+              rel_dir=${rel_dir%/catalog.json}
+              id=$(printf '%s' "$rel_dir" | tr '/_' '__-')
               echo "  - id: golden-$id"
               echo "    url: $c"
             done
@@ -57,6 +59,23 @@ jobs:
           } > /tmp/canary.yaml
           cat /tmp/canary.yaml
           grep -q "url:" /tmp/canary.yaml || { echo "::error::no example catalogs found in portolan-spec@$tag"; exit 1; }
+          .venv/bin/python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          config = yaml.safe_load(Path('/tmp/canary.yaml').read_text())
+          catalogs = config['catalogs']
+          seen = {}
+          for catalog in catalogs:
+              seen.setdefault(catalog['id'], []).append(catalog['url'])
+          duplicates = {catalog_id: urls for catalog_id, urls in seen.items() if len(urls) > 1}
+          if duplicates:
+              for catalog_id, urls in duplicates.items():
+                  print(f"::error::duplicate canary catalog id '{catalog_id}'")
+                  for url in urls:
+                      print(f"  duplicate: {url}")
+              raise SystemExit(1)
+          PY
 
       - name: Adapter tests against fixtures with the real tools
         run: .venv/bin/pytest -m tools -v
