@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-12-04T04:50:26Z (light mode)
+Run: 2026-12-05T12:40:09Z (light mode)
 
 | | |
 |---|---|
@@ -335,7 +335,7 @@ Each entry ends with the command that reproduces it.
 ```sh
 # Validators at the versions used in this run:
 uv tool install --force rashid==0.5.2
-uv tool install --force portolan-cli==0.9.0
+uv tool install --force portolan-cli==0.10.0
 uv tool install --force stac-valid==4.9.1
 uv tool install --force stac-check==2.1.0
 uv tool install --force geoparquet-io==1.8.0
@@ -371,11 +371,11 @@ conformance run --config config.yaml --out reports/ --mode light --catalog bafu-
 | hosting-probe | native-0.1.0 |
 | parquet-footer | native-0.1.0 |
 | pmtiles | 1.31.2 |
-| portolan-cli | 0.9.0 |
+| portolan-cli | 0.10.0 |
 | python | 3.14.4 |
 | rashid | 0.5.2 |
 | rio-cogeo | 7.0.4 |
 | stac-check | 2.1.0 |
 | stac-validator | 4.9.1 |
-| uv | 0.13.12 |
+| uv | 0.13.13 |
 | zarr-probe | native-0.1.0 |
