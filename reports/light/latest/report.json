@@ -1,11 +1,11 @@
 {
   "schema": "foen-portolan-conformance/report@1",
   "run": {
-    "started": "2026-12-08T14:56:09Z",
-    "finished": "2026-12-08T14:56:19Z",
+    "started": "2026-12-09T17:25:06Z",
+    "finished": "2026-12-09T17:25:17Z",
     "mode": "light",
     "infra_errors": [],
-    "previous_run": "2026-12-07T14:15:57Z",
+    "previous_run": "2026-12-08T14:56:09Z",
     "reproduce": "# Validators at the versions used in this run:\nuv tool install --force rashid==0.5.2\nuv tool install --force portolan-cli==0.10.0\nuv tool install --force stac-valid==4.9.1\nuv tool install --force stac-check==2.1.0\nuv tool install --force geoparquet-io==1.8.0\nuv tool install --force rasterio --with rio-cogeo==7.0.4\n# pmtiles 1.31.2: https://github.com/protomaps/go-pmtiles/releases/tag/v1.31.2\n# This repository at the same commit, then:\nconformance run --config config.yaml --out reports/ --mode light --catalog bafu-portolan --max-asset-size-gb 2\n# Spec: portolan-sdi/portolan-spec@v0.3.0 (f758c6e5ec05e411a19a276251bbbe3b8ba53916)",
     "findings_parquet": true,
     "parquet": {
@@ -13444,6 +13444,16 @@
     {
       "date": "2026-12-08",
       "started": "2026-12-08T14:56:09Z",
+      "pct_fully_conformant": 0.0,
+      "pct_must_conformant": 33.3,
+      "must_failures": 12,
+      "should_warnings": 133,
+      "scored_assets": 15,
+      "spec_version": "0.3.0"
+    },
+    {
+      "date": "2026-12-09",
+      "started": "2026-12-09T17:25:06Z",
       "pct_fully_conformant": 0.0,
       "pct_must_conformant": 33.3,
       "must_failures": 12,
