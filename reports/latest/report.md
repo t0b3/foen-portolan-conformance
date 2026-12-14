@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-12-07T16:57:36Z (full mode)
+Run: 2026-12-14T22:31:26Z (full mode)
 
 | | |
 |---|---|
@@ -476,5 +476,5 @@ conformance run --config config.yaml --out reports/ --mode full --catalog bafu-p
 | rio-cogeo | 7.0.4 |
 | stac-check | 2.1.0 |
 | stac-validator | 4.9.1 |
-| uv | 0.13.13 |
+| uv | 0.13.15 |
 | zarr-probe | native-0.1.0 |
