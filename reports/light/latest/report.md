@@ -2,7 +2,7 @@
 
 - **bafu-portolan**: BAFU Portolan <https://ron-portolan.s3.eu-central-1.amazonaws.com/portolan/catalog.json> (9 collections, 0 items, 31 assets)
 
-Run: 2026-12-14T20:03:40Z (light mode)
+Run: 2026-12-15T23:52:18Z (light mode)
 
 | | |
 |---|---|
